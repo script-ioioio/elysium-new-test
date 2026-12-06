@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-05",
+  "fetched_at": "2026-12-06",
   "period": {
     "date_from": "2025-10-09",
-    "date_to": "2026-12-05"
+    "date_to": "2026-12-06"
   },
   "account": {
     "id": "6309630233",
@@ -91,7 +91,7 @@
     {
       "id": "24294983751",
       "name": "Purchase EN — MaxCPC1",
-      "status": "ENABLED",
+      "status": "PAUSED",
       "channel": "SEARCH"
     },
     {
@@ -133,7 +133,7 @@
     {
       "id": "24306264478",
       "name": "Purchase RU — MaxCPC1",
-      "status": "ENABLED",
+      "status": "PAUSED",
       "channel": "SEARCH"
     },
     {
@@ -153,6 +153,12 @@
       "name": "YT | November | Leads | MM",
       "status": "ENABLED",
       "channel": "DEMAND_GEN"
+    },
+    {
+      "id": "24608206261",
+      "name": "Видео | Ютуб | 01.12",
+      "status": "ENABLED",
+      "channel": "VIDEO"
     },
     {
       "id": "23288394958",
@@ -241,12 +247,97 @@
   ],
   "daily": [
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "campaigns": [
+        {
+          "id": "24306264478",
+          "name": "Purchase RU — MaxCPC1",
+          "status": "PAUSED",
+          "type": "SEARCH",
+          "impressions": 85,
+          "clicks": 7,
+          "cost_usd": 9.22,
+          "ctr_pct": 8.2353,
+          "avg_cpc_usd": 1.3171,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": 28.16,
+          "lost_is_budget": 56.32,
+          "lost_is_rank": 15.52
+        },
+        {
+          "id": "24348862770",
+          "name": "Лиды | Ютуб | 14.10",
+          "status": "ENABLED",
+          "type": "DEMAND_GEN",
+          "impressions": 2707,
+          "clicks": 69,
+          "cost_usd": 6.1159,
+          "ctr_pct": 2.5489,
+          "avg_cpc_usd": 0.0886,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": null,
+          "lost_is_budget": null,
+          "lost_is_rank": null
+        },
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
+          "status": "PAUSED",
+          "type": "SEARCH",
+          "impressions": 89,
+          "clicks": 5,
+          "cost_usd": 5.59,
+          "ctr_pct": 5.618,
+          "avg_cpc_usd": 1.118,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": 31.06,
+          "lost_is_budget": 49.24,
+          "lost_is_rank": 19.7
+        },
+        {
+          "id": "24608206261",
+          "name": "Видео | Ютуб | 01.12",
           "status": "ENABLED",
+          "type": "VIDEO",
+          "impressions": 10,
+          "clicks": 0,
+          "cost_usd": 0.05,
+          "ctr_pct": 0.0,
+          "avg_cpc_usd": 0.0,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": null,
+          "lost_is_budget": null,
+          "lost_is_rank": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "campaigns": [
+        {
+          "id": "24306264478",
+          "name": "Purchase RU — MaxCPC1",
+          "status": "PAUSED",
+          "type": "SEARCH",
+          "impressions": 314,
+          "clicks": 14,
+          "cost_usd": 15.02,
+          "ctr_pct": 4.4586,
+          "avg_cpc_usd": 1.0729,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": 51.77,
+          "lost_is_budget": 13.99,
+          "lost_is_rank": 34.24
+        },
+        {
+          "id": "24294983751",
+          "name": "Purchase EN — MaxCPC1",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 80,
           "clicks": 8,
@@ -255,36 +346,20 @@
           "avg_cpc_usd": 1.285,
           "conversions": 0.0,
           "cpl_usd": null,
-          "search_is_pct": 16.31,
-          "lost_is_budget": 74.47,
-          "lost_is_rank": 9.22
-        },
-        {
-          "id": "24306264478",
-          "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
-          "type": "SEARCH",
-          "impressions": 265,
-          "clicks": 10,
-          "cost_usd": 9.38,
-          "ctr_pct": 3.7736,
-          "avg_cpc_usd": 0.938,
-          "conversions": 0.0,
-          "cpl_usd": null,
-          "search_is_pct": 46.41,
-          "lost_is_budget": 7.73,
-          "lost_is_rank": 45.86
+          "search_is_pct": 21.43,
+          "lost_is_budget": 64.29,
+          "lost_is_rank": 14.29
         },
         {
           "id": "24348862770",
           "name": "Лиды | Ютуб | 14.10",
           "status": "ENABLED",
           "type": "DEMAND_GEN",
-          "impressions": 3344,
-          "clicks": 55,
-          "cost_usd": 5.8039,
-          "ctr_pct": 1.6447,
-          "avg_cpc_usd": 0.1055,
+          "impressions": 4795,
+          "clicks": 76,
+          "cost_usd": 10.1881,
+          "ctr_pct": 1.585,
+          "avg_cpc_usd": 0.1341,
           "conversions": 0.0,
           "cpl_usd": null,
           "search_is_pct": null,
@@ -299,7 +374,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 178,
           "clicks": 11,
@@ -331,7 +406,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 29,
           "clicks": 8,
@@ -352,7 +427,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 180,
           "clicks": 11,
@@ -384,7 +459,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 103,
           "clicks": 9,
@@ -405,7 +480,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 354,
           "clicks": 13,
@@ -437,7 +512,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 92,
           "clicks": 8,
@@ -458,7 +533,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 154,
           "clicks": 11,
@@ -474,7 +549,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 105,
           "clicks": 10,
@@ -543,7 +618,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 82,
           "clicks": 9,
@@ -591,7 +666,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 102,
           "clicks": 6,
@@ -612,7 +687,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 93,
           "clicks": 13,
@@ -628,7 +703,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 74,
           "clicks": 10,
@@ -745,7 +820,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 187,
           "clicks": 9,
@@ -761,7 +836,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 153,
           "clicks": 9,
@@ -814,7 +889,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 204,
           "clicks": 9,
@@ -878,7 +953,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 122,
           "clicks": 8,
@@ -915,7 +990,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 158,
           "clicks": 11,
@@ -963,7 +1038,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 136,
           "clicks": 9,
@@ -1016,7 +1091,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 165,
           "clicks": 10,
@@ -1064,7 +1139,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 112,
           "clicks": 11,
@@ -1117,7 +1192,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 180,
           "clicks": 11,
@@ -1149,7 +1224,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 79,
           "clicks": 9,
@@ -1218,7 +1293,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 194,
           "clicks": 12,
@@ -1234,7 +1309,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 49,
           "clicks": 10,
@@ -1319,7 +1394,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 148,
           "clicks": 10,
@@ -1335,7 +1410,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 125,
           "clicks": 11,
@@ -1420,7 +1495,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 136,
           "clicks": 11,
@@ -1436,7 +1511,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 127,
           "clicks": 9,
@@ -1521,7 +1596,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 165,
           "clicks": 11,
@@ -1537,7 +1612,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 106,
           "clicks": 9,
@@ -1622,7 +1697,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 140,
           "clicks": 10,
@@ -1638,7 +1713,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 109,
           "clicks": 11,
@@ -1723,7 +1798,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 218,
           "clicks": 11,
@@ -1739,7 +1814,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 158,
           "clicks": 9,
@@ -1824,7 +1899,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 224,
           "clicks": 13,
@@ -1840,7 +1915,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 55,
           "clicks": 9,
@@ -1925,7 +2000,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 93,
           "clicks": 9,
@@ -1941,7 +2016,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 294,
           "clicks": 11,
@@ -2026,7 +2101,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 87,
           "clicks": 11,
@@ -2042,7 +2117,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 151,
           "clicks": 12,
@@ -2127,7 +2202,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 92,
           "clicks": 11,
@@ -2143,7 +2218,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 125,
           "clicks": 9,
@@ -2212,7 +2287,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 188,
           "clicks": 11,
@@ -2228,7 +2303,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 149,
           "clicks": 13,
@@ -2329,7 +2404,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 187,
           "clicks": 15,
@@ -2345,7 +2420,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 195,
           "clicks": 11,
@@ -2398,7 +2473,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 371,
           "clicks": 18,
@@ -2414,7 +2489,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 186,
           "clicks": 13,
@@ -2467,7 +2542,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 245,
           "clicks": 18,
@@ -2483,7 +2558,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 297,
           "clicks": 19,
@@ -2552,7 +2627,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 94,
           "clicks": 7,
@@ -2584,7 +2659,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 15,
           "clicks": 1,
@@ -3122,7 +3197,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 92,
           "clicks": 5,
@@ -3138,7 +3213,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 59,
           "clicks": 3,
@@ -3159,7 +3234,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 135,
           "clicks": 14,
@@ -3175,7 +3250,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 253,
           "clicks": 16,
@@ -3244,7 +3319,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 180,
           "clicks": 16,
@@ -3292,7 +3367,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 167,
           "clicks": 13,
@@ -3345,7 +3420,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 115,
           "clicks": 17,
@@ -3361,7 +3436,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 149,
           "clicks": 16,
@@ -3446,7 +3521,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 80,
           "clicks": 13,
@@ -3462,7 +3537,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 199,
           "clicks": 15,
@@ -3547,7 +3622,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 245,
           "clicks": 14,
@@ -3563,7 +3638,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 293,
           "clicks": 15,
@@ -3648,7 +3723,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 84,
           "clicks": 17,
@@ -3664,7 +3739,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 91,
           "clicks": 14,
@@ -3749,7 +3824,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 131,
           "clicks": 14,
@@ -3765,7 +3840,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 148,
           "clicks": 16,
@@ -3850,7 +3925,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 100,
           "clicks": 14,
@@ -3866,7 +3941,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 211,
           "clicks": 16,
@@ -3951,7 +4026,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 182,
           "clicks": 18,
@@ -3967,7 +4042,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 159,
           "clicks": 12,
@@ -4052,7 +4127,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 178,
           "clicks": 16,
@@ -4068,7 +4143,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 200,
           "clicks": 14,
@@ -4153,7 +4228,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 97,
           "clicks": 14,
@@ -4169,7 +4244,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 139,
           "clicks": 16,
@@ -4254,7 +4329,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 147,
           "clicks": 17,
@@ -4286,7 +4361,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 199,
           "clicks": 13,
@@ -4355,7 +4430,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 306,
           "clicks": 23,
@@ -4371,7 +4446,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 183,
           "clicks": 15,
@@ -4456,7 +4531,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 342,
           "clicks": 24,
@@ -4472,7 +4547,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 111,
           "clicks": 13,
@@ -4541,7 +4616,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 289,
           "clicks": 27,
@@ -4557,7 +4632,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 145,
           "clicks": 15,
@@ -4626,7 +4701,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 231,
           "clicks": 24,
@@ -4642,7 +4717,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 106,
           "clicks": 15,
@@ -4727,7 +4802,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 262,
           "clicks": 26,
@@ -4743,7 +4818,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 111,
           "clicks": 16,
@@ -4780,7 +4855,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 327,
           "clicks": 23,
@@ -4796,7 +4871,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 142,
           "clicks": 16,
@@ -4833,7 +4908,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 371,
           "clicks": 24,
@@ -4849,7 +4924,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 148,
           "clicks": 16,
@@ -4870,7 +4945,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 384,
           "clicks": 25,
@@ -4886,7 +4961,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 157,
           "clicks": 15,
@@ -4923,7 +4998,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 258,
           "clicks": 24,
@@ -4939,7 +5014,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 183,
           "clicks": 17,
@@ -4976,7 +5051,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 339,
           "clicks": 25,
@@ -4992,7 +5067,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 266,
           "clicks": 17,
@@ -5029,7 +5104,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 353,
           "clicks": 25,
@@ -5061,7 +5136,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 182,
           "clicks": 16,
@@ -5082,7 +5157,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 263,
           "clicks": 26,
@@ -5114,7 +5189,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 138,
           "clicks": 17,
@@ -5135,7 +5210,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 191,
           "clicks": 24,
@@ -5167,7 +5242,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 117,
           "clicks": 16,
@@ -5188,7 +5263,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 306,
           "clicks": 26,
@@ -5204,7 +5279,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 304,
           "clicks": 20,
@@ -5257,7 +5332,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 126,
           "clicks": 17,
@@ -5273,7 +5348,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 203,
           "clicks": 18,
@@ -5294,7 +5369,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 172,
           "clicks": 15,
@@ -5310,7 +5385,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 199,
           "clicks": 16,
@@ -5347,7 +5422,7 @@
         {
           "id": "24294983751",
           "name": "Purchase EN — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 126,
           "clicks": 20,
@@ -5363,7 +5438,7 @@
         {
           "id": "24306264478",
           "name": "Purchase RU — MaxCPC1",
-          "status": "ENABLED",
+          "status": "PAUSED",
           "type": "SEARCH",
           "impressions": 95,
           "clicks": 16,
@@ -9642,6 +9717,106 @@
   ],
   "device_daily": [
     {
+      "date": "2026-12-06",
+      "device": "DESKTOP",
+      "campaign_id": "24294983751",
+      "impressions": 19,
+      "clicks": 2,
+      "cost_usd": 2.16,
+      "ctr_pct": 10.5263,
+      "avg_cpc_usd": 1.08
+    },
+    {
+      "date": "2026-12-06",
+      "device": "DESKTOP",
+      "campaign_id": "24348862770",
+      "impressions": 894,
+      "clicks": 3,
+      "cost_usd": 3.6827,
+      "ctr_pct": 0.3356,
+      "avg_cpc_usd": 1.2276
+    },
+    {
+      "date": "2026-12-06",
+      "device": "DESKTOP",
+      "campaign_id": "24608206261",
+      "impressions": 2,
+      "clicks": 0,
+      "cost_usd": 0.01,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "device": "MOBILE",
+      "campaign_id": "24294983751",
+      "impressions": 69,
+      "clicks": 3,
+      "cost_usd": 3.43,
+      "ctr_pct": 4.3478,
+      "avg_cpc_usd": 1.1433
+    },
+    {
+      "date": "2026-12-06",
+      "device": "MOBILE",
+      "campaign_id": "24306264478",
+      "impressions": 80,
+      "clicks": 7,
+      "cost_usd": 9.22,
+      "ctr_pct": 8.75,
+      "avg_cpc_usd": 1.3171
+    },
+    {
+      "date": "2026-12-06",
+      "device": "MOBILE",
+      "campaign_id": "24348862770",
+      "impressions": 1642,
+      "clicks": 65,
+      "cost_usd": 2.2612,
+      "ctr_pct": 3.9586,
+      "avg_cpc_usd": 0.0348
+    },
+    {
+      "date": "2026-12-06",
+      "device": "MOBILE",
+      "campaign_id": "24608206261",
+      "impressions": 6,
+      "clicks": 0,
+      "cost_usd": 0.03,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "device": "TABLET",
+      "campaign_id": "24348862770",
+      "impressions": 88,
+      "clicks": 1,
+      "cost_usd": 0.0941,
+      "ctr_pct": 1.1364,
+      "avg_cpc_usd": 0.0941
+    },
+    {
+      "date": "2026-12-06",
+      "device": "CONNECTED_TV",
+      "campaign_id": "24348862770",
+      "impressions": 83,
+      "clicks": 0,
+      "cost_usd": 0.0778,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "device": "CONNECTED_TV",
+      "campaign_id": "24608206261",
+      "impressions": 1,
+      "clicks": 0,
+      "cost_usd": 0.01,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
       "date": "2026-12-05",
       "device": "DESKTOP",
       "campaign_id": "24294983751",
@@ -9655,21 +9830,21 @@
       "date": "2026-12-05",
       "device": "DESKTOP",
       "campaign_id": "24306264478",
-      "impressions": 33,
-      "clicks": 3,
-      "cost_usd": 3.97,
-      "ctr_pct": 9.0909,
-      "avg_cpc_usd": 1.3233
+      "impressions": 41,
+      "clicks": 4,
+      "cost_usd": 5.26,
+      "ctr_pct": 9.7561,
+      "avg_cpc_usd": 1.315
     },
     {
       "date": "2026-12-05",
       "device": "DESKTOP",
       "campaign_id": "24348862770",
-      "impressions": 1202,
-      "clicks": 5,
-      "cost_usd": 2.482,
-      "ctr_pct": 0.416,
-      "avg_cpc_usd": 0.4964
+      "impressions": 1785,
+      "clicks": 6,
+      "cost_usd": 5.1554,
+      "ctr_pct": 0.3361,
+      "avg_cpc_usd": 0.8592
     },
     {
       "date": "2026-12-05",
@@ -9685,21 +9860,21 @@
       "date": "2026-12-05",
       "device": "MOBILE",
       "campaign_id": "24306264478",
-      "impressions": 226,
-      "clicks": 7,
-      "cost_usd": 5.41,
-      "ctr_pct": 3.0973,
-      "avg_cpc_usd": 0.7729
+      "impressions": 267,
+      "clicks": 10,
+      "cost_usd": 9.76,
+      "ctr_pct": 3.7453,
+      "avg_cpc_usd": 0.976
     },
     {
       "date": "2026-12-05",
       "device": "MOBILE",
       "campaign_id": "24348862770",
-      "impressions": 1899,
-      "clicks": 48,
-      "cost_usd": 3.0312,
-      "ctr_pct": 2.5276,
-      "avg_cpc_usd": 0.0631
+      "impressions": 2654,
+      "clicks": 67,
+      "cost_usd": 4.5144,
+      "ctr_pct": 2.5245,
+      "avg_cpc_usd": 0.0674
     },
     {
       "date": "2026-12-05",
@@ -9715,21 +9890,21 @@
       "date": "2026-12-05",
       "device": "TABLET",
       "campaign_id": "24348862770",
-      "impressions": 109,
-      "clicks": 1,
-      "cost_usd": 0.1588,
-      "ctr_pct": 0.9174,
-      "avg_cpc_usd": 0.1588
+      "impressions": 156,
+      "clicks": 2,
+      "cost_usd": 0.2488,
+      "ctr_pct": 1.2821,
+      "avg_cpc_usd": 0.1244
     },
     {
       "date": "2026-12-05",
       "device": "CONNECTED_TV",
       "campaign_id": "24348862770",
-      "impressions": 134,
+      "impressions": 200,
       "clicks": 1,
-      "cost_usd": 0.1319,
-      "ctr_pct": 0.7463,
-      "avg_cpc_usd": 0.1319
+      "cost_usd": 0.2695,
+      "ctr_pct": 0.5,
+      "avg_cpc_usd": 0.2695
     },
     {
       "date": "2026-12-04",
@@ -26445,6 +26620,30 @@
         "cost_usd": 3.86
       },
       {
+        "date": "2026-12-06",
+        "gender": "MALE",
+        "campaign_id": "24294983751",
+        "impressions": 29,
+        "clicks": 2,
+        "cost_usd": 2.14
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "FEMALE",
+        "campaign_id": "24294983751",
+        "impressions": 19,
+        "clicks": 1,
+        "cost_usd": 0.87
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "UNDETERMINED",
+        "campaign_id": "24294983751",
+        "impressions": 41,
+        "clicks": 2,
+        "cost_usd": 2.58
+      },
+      {
         "date": "2026-09-29",
         "gender": "MALE",
         "campaign_id": "24295008156",
@@ -28096,7 +28295,7 @@
         "date": "2026-12-05",
         "gender": "MALE",
         "campaign_id": "24306264478",
-        "impressions": 101,
+        "impressions": 118,
         "clicks": 4,
         "cost_usd": 2.75
       },
@@ -28104,17 +28303,41 @@
         "date": "2026-12-05",
         "gender": "FEMALE",
         "campaign_id": "24306264478",
-        "impressions": 102,
-        "clicks": 4,
-        "cost_usd": 4.31
+        "impressions": 120,
+        "clicks": 5,
+        "cost_usd": 6.12
       },
       {
         "date": "2026-12-05",
         "gender": "UNDETERMINED",
         "campaign_id": "24306264478",
-        "impressions": 62,
+        "impressions": 76,
+        "clicks": 5,
+        "cost_usd": 6.15
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "MALE",
+        "campaign_id": "24306264478",
+        "impressions": 29,
+        "clicks": 3,
+        "cost_usd": 3.57
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "FEMALE",
+        "campaign_id": "24306264478",
+        "impressions": 32,
         "clicks": 2,
-        "cost_usd": 2.32
+        "cost_usd": 3.07
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "UNDETERMINED",
+        "campaign_id": "24306264478",
+        "impressions": 24,
+        "clicks": 2,
+        "cost_usd": 2.58
       },
       {
         "date": "2026-10-12",
@@ -29168,25 +29391,49 @@
         "date": "2026-12-05",
         "gender": "MALE",
         "campaign_id": "24348862770",
-        "impressions": 2182,
-        "clicks": 33,
-        "cost_usd": 4.345
+        "impressions": 3116,
+        "clicks": 43,
+        "cost_usd": 7.6026
       },
       {
         "date": "2026-12-05",
         "gender": "FEMALE",
         "campaign_id": "24348862770",
-        "impressions": 821,
-        "clicks": 18,
-        "cost_usd": 1.2299
+        "impressions": 1188,
+        "clicks": 28,
+        "cost_usd": 2.2729
       },
       {
         "date": "2026-12-05",
         "gender": "UNDETERMINED",
         "campaign_id": "24348862770",
-        "impressions": 341,
-        "clicks": 4,
-        "cost_usd": 0.229
+        "impressions": 491,
+        "clicks": 5,
+        "cost_usd": 0.3127
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "MALE",
+        "campaign_id": "24348862770",
+        "impressions": 1738,
+        "clicks": 41,
+        "cost_usd": 4.7902
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "FEMALE",
+        "campaign_id": "24348862770",
+        "impressions": 670,
+        "clicks": 25,
+        "cost_usd": 1.1342
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "UNDETERMINED",
+        "campaign_id": "24348862770",
+        "impressions": 299,
+        "clicks": 3,
+        "cost_usd": 0.1915
       },
       {
         "date": "2026-11-14",
@@ -30251,6 +30498,22 @@
         "impressions": 2666,
         "clicks": 13,
         "cost_usd": 0.8359
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "MALE",
+        "campaign_id": "24608206261",
+        "impressions": 4,
+        "clicks": 0,
+        "cost_usd": 0.02
+      },
+      {
+        "date": "2026-12-06",
+        "gender": "FEMALE",
+        "campaign_id": "24608206261",
+        "impressions": 6,
+        "clicks": 0,
+        "cost_usd": 0.03
       }
     ],
     "age": [
@@ -40559,6 +40822,38 @@
         "cost_usd": 3.86
       },
       {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_25_34",
+        "campaign_id": "24294983751",
+        "impressions": 11,
+        "clicks": 1,
+        "cost_usd": 0.87
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_35_44",
+        "campaign_id": "24294983751",
+        "impressions": 15,
+        "clicks": 1,
+        "cost_usd": 1.26
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_45_54",
+        "campaign_id": "24294983751",
+        "impressions": 11,
+        "clicks": 1,
+        "cost_usd": 0.88
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_UNDETERMINED",
+        "campaign_id": "24294983751",
+        "impressions": 41,
+        "clicks": 2,
+        "cost_usd": 2.58
+      },
+      {
         "date": "2026-09-29",
         "age": "AGE_RANGE_45_54",
         "campaign_id": "24295008156",
@@ -43506,7 +43801,7 @@
         "date": "2026-12-05",
         "age": "AGE_RANGE_25_34",
         "campaign_id": "24306264478",
-        "impressions": 50,
+        "impressions": 66,
         "clicks": 1,
         "cost_usd": 1.25
       },
@@ -43514,17 +43809,49 @@
         "date": "2026-12-05",
         "age": "AGE_RANGE_35_44",
         "campaign_id": "24306264478",
-        "impressions": 45,
+        "impressions": 52,
         "clicks": 4,
         "cost_usd": 3.65
       },
       {
         "date": "2026-12-05",
+        "age": "AGE_RANGE_55_64",
+        "campaign_id": "24306264478",
+        "impressions": 42,
+        "clicks": 1,
+        "cost_usd": 1.81
+      },
+      {
+        "date": "2026-12-05",
         "age": "AGE_RANGE_UNDETERMINED",
         "campaign_id": "24306264478",
-        "impressions": 64,
+        "impressions": 77,
+        "clicks": 5,
+        "cost_usd": 6.15
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_25_34",
+        "campaign_id": "24306264478",
+        "impressions": 24,
         "clicks": 2,
-        "cost_usd": 2.32
+        "cost_usd": 2.54
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_45_54",
+        "campaign_id": "24306264478",
+        "impressions": 11,
+        "clicks": 3,
+        "cost_usd": 4.1
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_UNDETERMINED",
+        "campaign_id": "24306264478",
+        "impressions": 23,
+        "clicks": 2,
+        "cost_usd": 2.58
       },
       {
         "date": "2026-10-12",
@@ -45474,57 +45801,113 @@
         "date": "2026-12-05",
         "age": "AGE_RANGE_18_24",
         "campaign_id": "24348862770",
-        "impressions": 230,
-        "clicks": 4,
-        "cost_usd": 0.2752
+        "impressions": 343,
+        "clicks": 6,
+        "cost_usd": 0.5177
       },
       {
         "date": "2026-12-05",
         "age": "AGE_RANGE_25_34",
         "campaign_id": "24348862770",
-        "impressions": 830,
-        "clicks": 14,
-        "cost_usd": 1.2751
+        "impressions": 1181,
+        "clicks": 18,
+        "cost_usd": 2.6523
       },
       {
         "date": "2026-12-05",
         "age": "AGE_RANGE_35_44",
         "campaign_id": "24348862770",
-        "impressions": 842,
-        "clicks": 14,
-        "cost_usd": 1.5399
+        "impressions": 1177,
+        "clicks": 21,
+        "cost_usd": 2.4233
       },
       {
         "date": "2026-12-05",
         "age": "AGE_RANGE_45_54",
         "campaign_id": "24348862770",
-        "impressions": 526,
-        "clicks": 4,
-        "cost_usd": 1.0317
+        "impressions": 795,
+        "clicks": 7,
+        "cost_usd": 1.8948
       },
       {
         "date": "2026-12-05",
         "age": "AGE_RANGE_55_64",
         "campaign_id": "24348862770",
-        "impressions": 375,
-        "clicks": 7,
-        "cost_usd": 0.6291
+        "impressions": 527,
+        "clicks": 10,
+        "cost_usd": 1.2953
       },
       {
         "date": "2026-12-05",
         "age": "AGE_RANGE_65_UP",
         "campaign_id": "24348862770",
-        "impressions": 216,
-        "clicks": 8,
-        "cost_usd": 0.8692
+        "impressions": 300,
+        "clicks": 9,
+        "cost_usd": 1.1313
       },
       {
         "date": "2026-12-05",
         "age": "AGE_RANGE_UNDETERMINED",
         "campaign_id": "24348862770",
-        "impressions": 325,
-        "clicks": 4,
-        "cost_usd": 0.1837
+        "impressions": 472,
+        "clicks": 5,
+        "cost_usd": 0.2734
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_18_24",
+        "campaign_id": "24348862770",
+        "impressions": 209,
+        "clicks": 1,
+        "cost_usd": 0.4842
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_25_34",
+        "campaign_id": "24348862770",
+        "impressions": 694,
+        "clicks": 10,
+        "cost_usd": 1.5596
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_35_44",
+        "campaign_id": "24348862770",
+        "impressions": 668,
+        "clicks": 23,
+        "cost_usd": 1.5034
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_45_54",
+        "campaign_id": "24348862770",
+        "impressions": 431,
+        "clicks": 17,
+        "cost_usd": 1.4078
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_55_64",
+        "campaign_id": "24348862770",
+        "impressions": 282,
+        "clicks": 10,
+        "cost_usd": 0.7661
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_65_UP",
+        "campaign_id": "24348862770",
+        "impressions": 129,
+        "clicks": 5,
+        "cost_usd": 0.2216
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_UNDETERMINED",
+        "campaign_id": "24348862770",
+        "impressions": 294,
+        "clicks": 3,
+        "cost_usd": 0.1732
       },
       {
         "date": "2026-11-14",
@@ -47421,6 +47804,30 @@
         "impressions": 2568,
         "clicks": 12,
         "cost_usd": 0.756
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_25_34",
+        "campaign_id": "24608206261",
+        "impressions": 3,
+        "clicks": 0,
+        "cost_usd": 0.01
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_35_44",
+        "campaign_id": "24608206261",
+        "impressions": 4,
+        "clicks": 0,
+        "cost_usd": 0.03
+      },
+      {
+        "date": "2026-12-06",
+        "age": "AGE_RANGE_55_64",
+        "campaign_id": "24608206261",
+        "impressions": 1,
+        "clicks": 0,
+        "cost_usd": 0.01
       }
     ]
   }
