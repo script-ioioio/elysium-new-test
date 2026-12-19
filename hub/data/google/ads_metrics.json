@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "fetched_at": "2026-12-18",
+  "fetched_at": "2026-12-19",
   "period": {
     "date_from": "2025-10-09",
-    "date_to": "2026-12-18"
+    "date_to": "2026-12-19"
   },
   "account": {
     "id": "6309630233",
@@ -41,6 +41,12 @@
       "channel": "SEARCH"
     },
     {
+      "id": "24657795730",
+      "name": "PM | EN | December | Leads | MM #2",
+      "status": "ENABLED",
+      "channel": "PERFORMANCE_MAX"
+    },
+    {
       "id": "24457621332",
       "name": "PM | EN | November | Leads | MM",
       "status": "ENABLED",
@@ -50,6 +56,12 @@
       "id": "24337802601",
       "name": "PM | EN | October | Leads | MM",
       "status": "PAUSED",
+      "channel": "PERFORMANCE_MAX"
+    },
+    {
+      "id": "24651361151",
+      "name": "PM | RU | December | Leads | MM #2",
+      "status": "ENABLED",
       "channel": "PERFORMANCE_MAX"
     },
     {
@@ -147,6 +159,12 @@
       "name": "Search | Competitors | October | MM",
       "status": "PAUSED",
       "channel": "SEARCH"
+    },
+    {
+      "id": "24651361160",
+      "name": "YT | December | Leads | MM #2",
+      "status": "ENABLED",
+      "channel": "DEMAND_GEN"
     },
     {
       "id": "24468918940",
@@ -259,18 +277,18 @@
   ],
   "daily": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "campaigns": [
         {
-          "id": "24608206261",
-          "name": "Видео | Ютуб английский | 01.12",
+          "id": "24651361151",
+          "name": "PM | RU | December | Leads | MM #2",
           "status": "ENABLED",
-          "type": "VIDEO",
-          "impressions": 1156,
-          "clicks": 1,
-          "cost_usd": 6.0078,
-          "ctr_pct": 0.0865,
-          "avg_cpc_usd": 6.0078,
+          "type": "PERFORMANCE_MAX",
+          "impressions": 1651,
+          "clicks": 117,
+          "cost_usd": 9.4801,
+          "ctr_pct": 7.0866,
+          "avg_cpc_usd": 0.081,
           "conversions": 0.0,
           "cpl_usd": null,
           "search_is_pct": null,
@@ -278,15 +296,31 @@
           "lost_is_rank": null
         },
         {
-          "id": "24625140912",
-          "name": "Видео | ютуб | русский язык",
+          "id": "24657795730",
+          "name": "PM | EN | December | Leads | MM #2",
+          "status": "ENABLED",
+          "type": "PERFORMANCE_MAX",
+          "impressions": 701,
+          "clicks": 64,
+          "cost_usd": 7.2174,
+          "ctr_pct": 9.1298,
+          "avg_cpc_usd": 0.1128,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": null,
+          "lost_is_budget": null,
+          "lost_is_rank": null
+        },
+        {
+          "id": "24608206261",
+          "name": "Видео | Ютуб английский | 01.12",
           "status": "ENABLED",
           "type": "VIDEO",
-          "impressions": 13280,
-          "clicks": 0,
-          "cost_usd": 4.7051,
-          "ctr_pct": 0.0,
-          "avg_cpc_usd": 0.0,
+          "impressions": 5800,
+          "clicks": 4,
+          "cost_usd": 5.2469,
+          "ctr_pct": 0.069,
+          "avg_cpc_usd": 1.3117,
           "conversions": 0.0,
           "cpl_usd": null,
           "search_is_pct": null,
@@ -298,11 +332,96 @@
           "name": "Видео | ютуб | Грузинский язык",
           "status": "ENABLED",
           "type": "VIDEO",
-          "impressions": 13680,
-          "clicks": 5,
-          "cost_usd": 4.455,
-          "ctr_pct": 0.0365,
-          "avg_cpc_usd": 0.891,
+          "impressions": 13730,
+          "clicks": 3,
+          "cost_usd": 4.5626,
+          "ctr_pct": 0.0218,
+          "avg_cpc_usd": 1.5209,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": null,
+          "lost_is_budget": null,
+          "lost_is_rank": null
+        },
+        {
+          "id": "24625140912",
+          "name": "Видео | ютуб | русский язык",
+          "status": "ENABLED",
+          "type": "VIDEO",
+          "impressions": 12413,
+          "clicks": 1,
+          "cost_usd": 4.3315,
+          "ctr_pct": 0.0081,
+          "avg_cpc_usd": 4.3315,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": null,
+          "lost_is_budget": null,
+          "lost_is_rank": null
+        },
+        {
+          "id": "24651361160",
+          "name": "YT | December | Leads | MM #2",
+          "status": "ENABLED",
+          "type": "DEMAND_GEN",
+          "impressions": 316,
+          "clicks": 3,
+          "cost_usd": 0.1516,
+          "ctr_pct": 0.9494,
+          "avg_cpc_usd": 0.0505,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": null,
+          "lost_is_budget": null,
+          "lost_is_rank": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "campaigns": [
+        {
+          "id": "24608206261",
+          "name": "Видео | Ютуб английский | 01.12",
+          "status": "ENABLED",
+          "type": "VIDEO",
+          "impressions": 3689,
+          "clicks": 3,
+          "cost_usd": 11.0292,
+          "ctr_pct": 0.0813,
+          "avg_cpc_usd": 3.6764,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": null,
+          "lost_is_budget": null,
+          "lost_is_rank": null
+        },
+        {
+          "id": "24624882387",
+          "name": "Видео | ютуб | Грузинский язык",
+          "status": "ENABLED",
+          "type": "VIDEO",
+          "impressions": 25398,
+          "clicks": 6,
+          "cost_usd": 8.3153,
+          "ctr_pct": 0.0236,
+          "avg_cpc_usd": 1.3859,
+          "conversions": 0.0,
+          "cpl_usd": null,
+          "search_is_pct": null,
+          "lost_is_budget": null,
+          "lost_is_rank": null
+        },
+        {
+          "id": "24625140912",
+          "name": "Видео | ютуб | русский язык",
+          "status": "ENABLED",
+          "type": "VIDEO",
+          "impressions": 22887,
+          "clicks": 2,
+          "cost_usd": 8.3015,
+          "ctr_pct": 0.0087,
+          "avg_cpc_usd": 4.1508,
           "conversions": 0.0,
           "cpl_usd": null,
           "search_is_pct": null,
@@ -319,11 +438,11 @@
           "name": "Видео | ютуб | русский язык",
           "status": "ENABLED",
           "type": "VIDEO",
-          "impressions": 23726,
+          "impressions": 23725,
           "clicks": 2,
-          "cost_usd": 8.3418,
+          "cost_usd": 8.3414,
           "ctr_pct": 0.0084,
-          "avg_cpc_usd": 4.1709,
+          "avg_cpc_usd": 4.1707,
           "conversions": 0.0,
           "cpl_usd": null,
           "search_is_pct": null,
@@ -335,11 +454,11 @@
           "name": "Видео | ютуб | Грузинский язык",
           "status": "ENABLED",
           "type": "VIDEO",
-          "impressions": 25257,
+          "impressions": 25251,
           "clicks": 4,
-          "cost_usd": 8.3097,
+          "cost_usd": 8.3075,
           "ctr_pct": 0.0158,
-          "avg_cpc_usd": 2.0774,
+          "avg_cpc_usd": 2.0769,
           "conversions": 0.0,
           "cpl_usd": null,
           "search_is_pct": null,
@@ -388,9 +507,9 @@
           "name": "Видео | ютуб | русский язык",
           "status": "ENABLED",
           "type": "VIDEO",
-          "impressions": 25989,
+          "impressions": 25988,
           "clicks": 4,
-          "cost_usd": 8.3535,
+          "cost_usd": 8.3534,
           "ctr_pct": 0.0154,
           "avg_cpc_usd": 2.0884,
           "conversions": 0.0,
@@ -10237,72 +10356,292 @@
   ],
   "device_daily": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "device": "DESKTOP",
       "campaign_id": "24608206261",
-      "impressions": 296,
+      "impressions": 1636,
       "clicks": 0,
-      "cost_usd": 1.7597,
+      "cost_usd": 1.8602,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "device": "DESKTOP",
       "campaign_id": "24624882387",
-      "impressions": 2284,
+      "impressions": 2187,
       "clicks": 0,
-      "cost_usd": 0.801,
+      "cost_usd": 0.8391,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "device": "DESKTOP",
       "campaign_id": "24625140912",
-      "impressions": 2013,
+      "impressions": 1505,
       "clicks": 0,
-      "cost_usd": 0.7355,
+      "cost_usd": 0.5268,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
     {
-      "date": "2026-12-18",
-      "device": "MOBILE",
-      "campaign_id": "24608206261",
-      "impressions": 727,
+      "date": "2026-12-19",
+      "device": "DESKTOP",
+      "campaign_id": "24651361151",
+      "impressions": 118,
+      "clicks": 4,
+      "cost_usd": 0.2021,
+      "ctr_pct": 3.3898,
+      "avg_cpc_usd": 0.0505
+    },
+    {
+      "date": "2026-12-19",
+      "device": "DESKTOP",
+      "campaign_id": "24651361160",
+      "impressions": 69,
       "clicks": 1,
-      "cost_usd": 3.5097,
-      "ctr_pct": 0.1376,
-      "avg_cpc_usd": 3.5097
+      "cost_usd": 0.0457,
+      "ctr_pct": 1.4493,
+      "avg_cpc_usd": 0.0457
+    },
+    {
+      "date": "2026-12-19",
+      "device": "DESKTOP",
+      "campaign_id": "24657795730",
+      "impressions": 59,
+      "clicks": 3,
+      "cost_usd": 0.2945,
+      "ctr_pct": 5.0847,
+      "avg_cpc_usd": 0.0982
+    },
+    {
+      "date": "2026-12-19",
+      "device": "MOBILE",
+      "campaign_id": "24608206261",
+      "impressions": 3802,
+      "clicks": 4,
+      "cost_usd": 3.014,
+      "ctr_pct": 0.1052,
+      "avg_cpc_usd": 0.7535
+    },
+    {
+      "date": "2026-12-19",
+      "device": "MOBILE",
+      "campaign_id": "24624882387",
+      "impressions": 2763,
+      "clicks": 3,
+      "cost_usd": 0.7936,
+      "ctr_pct": 0.1086,
+      "avg_cpc_usd": 0.2645
+    },
+    {
+      "date": "2026-12-19",
+      "device": "MOBILE",
+      "campaign_id": "24625140912",
+      "impressions": 3477,
+      "clicks": 1,
+      "cost_usd": 1.1003,
+      "ctr_pct": 0.0288,
+      "avg_cpc_usd": 1.1003
+    },
+    {
+      "date": "2026-12-19",
+      "device": "MOBILE",
+      "campaign_id": "24651361151",
+      "impressions": 1488,
+      "clicks": 109,
+      "cost_usd": 9.1663,
+      "ctr_pct": 7.3253,
+      "avg_cpc_usd": 0.0841
+    },
+    {
+      "date": "2026-12-19",
+      "device": "MOBILE",
+      "campaign_id": "24651361160",
+      "impressions": 195,
+      "clicks": 1,
+      "cost_usd": 0.079,
+      "ctr_pct": 0.5128,
+      "avg_cpc_usd": 0.079
+    },
+    {
+      "date": "2026-12-19",
+      "device": "MOBILE",
+      "campaign_id": "24657795730",
+      "impressions": 616,
+      "clicks": 57,
+      "cost_usd": 6.7136,
+      "ctr_pct": 9.2532,
+      "avg_cpc_usd": 0.1178
+    },
+    {
+      "date": "2026-12-19",
+      "device": "TABLET",
+      "campaign_id": "24608206261",
+      "impressions": 308,
+      "clicks": 0,
+      "cost_usd": 0.3117,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "device": "TABLET",
+      "campaign_id": "24624882387",
+      "impressions": 277,
+      "clicks": 0,
+      "cost_usd": 0.0854,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "device": "TABLET",
+      "campaign_id": "24625140912",
+      "impressions": 332,
+      "clicks": 0,
+      "cost_usd": 0.1093,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "device": "TABLET",
+      "campaign_id": "24651361151",
+      "impressions": 44,
+      "clicks": 4,
+      "cost_usd": 0.1117,
+      "ctr_pct": 9.0909,
+      "avg_cpc_usd": 0.0279
+    },
+    {
+      "date": "2026-12-19",
+      "device": "TABLET",
+      "campaign_id": "24651361160",
+      "impressions": 33,
+      "clicks": 1,
+      "cost_usd": 0.008,
+      "ctr_pct": 3.0303,
+      "avg_cpc_usd": 0.008
+    },
+    {
+      "date": "2026-12-19",
+      "device": "TABLET",
+      "campaign_id": "24657795730",
+      "impressions": 25,
+      "clicks": 4,
+      "cost_usd": 0.2093,
+      "ctr_pct": 16.0,
+      "avg_cpc_usd": 0.0523
+    },
+    {
+      "date": "2026-12-19",
+      "device": "CONNECTED_TV",
+      "campaign_id": "24608206261",
+      "impressions": 54,
+      "clicks": 0,
+      "cost_usd": 0.061,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "device": "CONNECTED_TV",
+      "campaign_id": "24624882387",
+      "impressions": 8503,
+      "clicks": 0,
+      "cost_usd": 2.8444,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "device": "CONNECTED_TV",
+      "campaign_id": "24625140912",
+      "impressions": 7099,
+      "clicks": 0,
+      "cost_usd": 2.5952,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "device": "CONNECTED_TV",
+      "campaign_id": "24651361160",
+      "impressions": 19,
+      "clicks": 0,
+      "cost_usd": 0.0188,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "device": "DESKTOP",
+      "campaign_id": "24608206261",
+      "impressions": 892,
+      "clicks": 0,
+      "cost_usd": 3.2188,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "device": "DESKTOP",
+      "campaign_id": "24624882387",
+      "impressions": 4140,
+      "clicks": 0,
+      "cost_usd": 1.5247,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "device": "DESKTOP",
+      "campaign_id": "24625140912",
+      "impressions": 3301,
+      "clicks": 0,
+      "cost_usd": 1.2363,
+      "ctr_pct": 0.0,
+      "avg_cpc_usd": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "device": "MOBILE",
+      "campaign_id": "24608206261",
+      "impressions": 2485,
+      "clicks": 3,
+      "cost_usd": 6.626,
+      "ctr_pct": 0.1207,
+      "avg_cpc_usd": 2.2087
     },
     {
       "date": "2026-12-18",
       "device": "MOBILE",
       "campaign_id": "24624882387",
-      "impressions": 2625,
-      "clicks": 5,
-      "cost_usd": 0.7158,
-      "ctr_pct": 0.1905,
-      "avg_cpc_usd": 0.1432
+      "impressions": 4370,
+      "clicks": 6,
+      "cost_usd": 1.2091,
+      "ctr_pct": 0.1373,
+      "avg_cpc_usd": 0.2015
     },
     {
       "date": "2026-12-18",
       "device": "MOBILE",
       "campaign_id": "24625140912",
-      "impressions": 4123,
-      "clicks": 0,
-      "cost_usd": 1.405,
-      "ctr_pct": 0.0,
-      "avg_cpc_usd": 0.0
+      "impressions": 6449,
+      "clicks": 2,
+      "cost_usd": 2.1932,
+      "ctr_pct": 0.031,
+      "avg_cpc_usd": 1.0966
     },
     {
       "date": "2026-12-18",
       "device": "TABLET",
       "campaign_id": "24608206261",
-      "impressions": 67,
+      "impressions": 217,
       "clicks": 0,
-      "cost_usd": 0.4456,
+      "cost_usd": 0.7689,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -10310,9 +10649,9 @@
       "date": "2026-12-18",
       "device": "TABLET",
       "campaign_id": "24624882387",
-      "impressions": 283,
+      "impressions": 470,
       "clicks": 0,
-      "cost_usd": 0.0828,
+      "cost_usd": 0.1402,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -10320,9 +10659,9 @@
       "date": "2026-12-18",
       "device": "TABLET",
       "campaign_id": "24625140912",
-      "impressions": 363,
+      "impressions": 638,
       "clicks": 0,
-      "cost_usd": 0.1177,
+      "cost_usd": 0.2171,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -10330,9 +10669,9 @@
       "date": "2026-12-18",
       "device": "CONNECTED_TV",
       "campaign_id": "24608206261",
-      "impressions": 66,
+      "impressions": 95,
       "clicks": 0,
-      "cost_usd": 0.2928,
+      "cost_usd": 0.4155,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -10340,9 +10679,9 @@
       "date": "2026-12-18",
       "device": "CONNECTED_TV",
       "campaign_id": "24624882387",
-      "impressions": 8488,
+      "impressions": 16418,
       "clicks": 0,
-      "cost_usd": 2.8554,
+      "cost_usd": 5.4413,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -10350,9 +10689,9 @@
       "date": "2026-12-18",
       "device": "CONNECTED_TV",
       "campaign_id": "24625140912",
-      "impressions": 6781,
+      "impressions": 12499,
       "clicks": 0,
-      "cost_usd": 2.4468,
+      "cost_usd": 4.6549,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -10370,9 +10709,9 @@
       "date": "2026-12-17",
       "device": "DESKTOP",
       "campaign_id": "24624882387",
-      "impressions": 3468,
+      "impressions": 3462,
       "clicks": 0,
-      "cost_usd": 1.1689,
+      "cost_usd": 1.1667,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -10380,9 +10719,9 @@
       "date": "2026-12-17",
       "device": "DESKTOP",
       "campaign_id": "24625140912",
-      "impressions": 3749,
+      "impressions": 3748,
       "clicks": 0,
-      "cost_usd": 1.3586,
+      "cost_usd": 1.3582,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -10490,9 +10829,9 @@
       "date": "2026-12-16",
       "device": "DESKTOP",
       "campaign_id": "24625140912",
-      "impressions": 3737,
+      "impressions": 3736,
       "clicks": 0,
-      "cost_usd": 1.1649,
+      "cost_usd": 1.1648,
       "ctr_pct": 0.0,
       "avg_cpc_usd": 0.0
     },
@@ -32537,25 +32876,49 @@
         "date": "2026-12-18",
         "gender": "MALE",
         "campaign_id": "24608206261",
-        "impressions": 605,
-        "clicks": 0,
-        "cost_usd": 3.3637
+        "impressions": 1998,
+        "clicks": 2,
+        "cost_usd": 6.1772
       },
       {
         "date": "2026-12-18",
         "gender": "FEMALE",
         "campaign_id": "24608206261",
-        "impressions": 542,
+        "impressions": 1677,
         "clicks": 1,
-        "cost_usd": 2.6305
+        "cost_usd": 4.8243
       },
       {
         "date": "2026-12-18",
         "gender": "UNDETERMINED",
         "campaign_id": "24608206261",
-        "impressions": 9,
+        "impressions": 14,
         "clicks": 0,
-        "cost_usd": 0.0136
+        "cost_usd": 0.0277
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "MALE",
+        "campaign_id": "24608206261",
+        "impressions": 3119,
+        "clicks": 3,
+        "cost_usd": 2.8173
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "FEMALE",
+        "campaign_id": "24608206261",
+        "impressions": 2676,
+        "clicks": 1,
+        "cost_usd": 2.4279
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "UNDETERMINED",
+        "campaign_id": "24608206261",
+        "impressions": 5,
+        "clicks": 0,
+        "cost_usd": 0.0018
       },
       {
         "date": "2026-12-14",
@@ -32633,17 +32996,17 @@
         "date": "2026-12-17",
         "gender": "MALE",
         "campaign_id": "24624882387",
-        "impressions": 10969,
+        "impressions": 10966,
         "clicks": 2,
-        "cost_usd": 3.6376
+        "cost_usd": 3.6366
       },
       {
         "date": "2026-12-17",
         "gender": "FEMALE",
         "campaign_id": "24624882387",
-        "impressions": 11463,
+        "impressions": 11460,
         "clicks": 2,
-        "cost_usd": 3.7754
+        "cost_usd": 3.7741
       },
       {
         "date": "2026-12-17",
@@ -32657,25 +33020,49 @@
         "date": "2026-12-18",
         "gender": "MALE",
         "campaign_id": "24624882387",
-        "impressions": 6083,
-        "clicks": 1,
-        "cost_usd": 1.9789
+        "impressions": 11093,
+        "clicks": 2,
+        "cost_usd": 3.6402
       },
       {
         "date": "2026-12-18",
         "gender": "FEMALE",
         "campaign_id": "24624882387",
-        "impressions": 6215,
+        "impressions": 11570,
         "clicks": 4,
-        "cost_usd": 2.0349
+        "cost_usd": 3.7786
       },
       {
         "date": "2026-12-18",
         "gender": "UNDETERMINED",
         "campaign_id": "24624882387",
-        "impressions": 1382,
+        "impressions": 2735,
         "clicks": 0,
-        "cost_usd": 0.4412
+        "cost_usd": 0.8965
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "MALE",
+        "campaign_id": "24624882387",
+        "impressions": 5977,
+        "clicks": 2,
+        "cost_usd": 1.9639
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "FEMALE",
+        "campaign_id": "24624882387",
+        "impressions": 6091,
+        "clicks": 1,
+        "cost_usd": 2.0272
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "UNDETERMINED",
+        "campaign_id": "24624882387",
+        "impressions": 1662,
+        "clicks": 0,
+        "cost_usd": 0.5715
       },
       {
         "date": "2026-12-14",
@@ -32729,9 +33116,9 @@
         "date": "2026-12-16",
         "gender": "MALE",
         "campaign_id": "24625140912",
-        "impressions": 13398,
+        "impressions": 13397,
         "clicks": 0,
-        "cost_usd": 4.2552
+        "cost_usd": 4.2551
       },
       {
         "date": "2026-12-16",
@@ -32761,9 +33148,9 @@
         "date": "2026-12-17",
         "gender": "FEMALE",
         "campaign_id": "24625140912",
-        "impressions": 10660,
+        "impressions": 10659,
         "clicks": 1,
-        "cost_usd": 3.7887
+        "cost_usd": 3.7883
       },
       {
         "date": "2026-12-17",
@@ -32777,25 +33164,73 @@
         "date": "2026-12-18",
         "gender": "MALE",
         "campaign_id": "24625140912",
-        "impressions": 6870,
-        "clicks": 0,
-        "cost_usd": 2.4398
+        "impressions": 11664,
+        "clicks": 2,
+        "cost_usd": 4.2211
       },
       {
         "date": "2026-12-18",
         "gender": "FEMALE",
         "campaign_id": "24625140912",
-        "impressions": 5963,
+        "impressions": 10400,
         "clicks": 0,
-        "cost_usd": 2.1239
+        "cost_usd": 3.8137
       },
       {
         "date": "2026-12-18",
         "gender": "UNDETERMINED",
         "campaign_id": "24625140912",
-        "impressions": 447,
+        "impressions": 823,
         "clicks": 0,
-        "cost_usd": 0.1414
+        "cost_usd": 0.2667
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "MALE",
+        "campaign_id": "24625140912",
+        "impressions": 6128,
+        "clicks": 1,
+        "cost_usd": 2.1302
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "FEMALE",
+        "campaign_id": "24625140912",
+        "impressions": 5796,
+        "clicks": 0,
+        "cost_usd": 2.0497
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "UNDETERMINED",
+        "campaign_id": "24625140912",
+        "impressions": 489,
+        "clicks": 0,
+        "cost_usd": 0.1517
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "MALE",
+        "campaign_id": "24651361160",
+        "impressions": 175,
+        "clicks": 2,
+        "cost_usd": 0.0882
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "FEMALE",
+        "campaign_id": "24651361160",
+        "impressions": 138,
+        "clicks": 1,
+        "cost_usd": 0.0621
+      },
+      {
+        "date": "2026-12-19",
+        "gender": "UNDETERMINED",
+        "campaign_id": "24651361160",
+        "impressions": 3,
+        "clicks": 0,
+        "cost_usd": 0.0013
       }
     ],
     "age": [
@@ -50907,41 +51342,73 @@
         "date": "2026-12-18",
         "age": "AGE_RANGE_25_34",
         "campaign_id": "24608206261",
-        "impressions": 345,
+        "impressions": 1291,
         "clicks": 0,
-        "cost_usd": 1.7952
+        "cost_usd": 3.4487
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_35_44",
         "campaign_id": "24608206261",
-        "impressions": 345,
-        "clicks": 0,
-        "cost_usd": 1.7434
+        "impressions": 1174,
+        "clicks": 1,
+        "cost_usd": 3.4369
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_45_54",
         "campaign_id": "24608206261",
-        "impressions": 231,
+        "impressions": 668,
         "clicks": 1,
-        "cost_usd": 1.1539
+        "cost_usd": 2.2101
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_55_64",
         "campaign_id": "24608206261",
-        "impressions": 229,
-        "clicks": 0,
-        "cost_usd": 1.3025
+        "impressions": 548,
+        "clicks": 1,
+        "cost_usd": 1.9207
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_UNDETERMINED",
         "campaign_id": "24608206261",
-        "impressions": 6,
+        "impressions": 8,
         "clicks": 0,
         "cost_usd": 0.0128
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_25_34",
+        "campaign_id": "24608206261",
+        "impressions": 2133,
+        "clicks": 1,
+        "cost_usd": 1.882
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_35_44",
+        "campaign_id": "24608206261",
+        "impressions": 1802,
+        "clicks": 1,
+        "cost_usd": 1.6739
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_45_54",
+        "campaign_id": "24608206261",
+        "impressions": 1136,
+        "clicks": 1,
+        "cost_usd": 1.0351
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_55_64",
+        "campaign_id": "24608206261",
+        "impressions": 727,
+        "clicks": 1,
+        "cost_usd": 0.656
       },
       {
         "date": "2026-12-14",
@@ -51115,17 +51582,17 @@
         "date": "2026-12-17",
         "age": "AGE_RANGE_18_24",
         "campaign_id": "24624882387",
-        "impressions": 2598,
+        "impressions": 2597,
         "clicks": 1,
-        "cost_usd": 0.8924
+        "cost_usd": 0.8923
       },
       {
         "date": "2026-12-17",
         "age": "AGE_RANGE_25_34",
         "campaign_id": "24624882387",
-        "impressions": 5892,
+        "impressions": 5891,
         "clicks": 1,
-        "cost_usd": 2.0456
+        "cost_usd": 2.0452
       },
       {
         "date": "2026-12-17",
@@ -51139,25 +51606,25 @@
         "date": "2026-12-17",
         "age": "AGE_RANGE_45_54",
         "campaign_id": "24624882387",
-        "impressions": 3090,
+        "impressions": 3088,
         "clicks": 0,
-        "cost_usd": 0.9899
+        "cost_usd": 0.989
       },
       {
         "date": "2026-12-17",
         "age": "AGE_RANGE_55_64",
         "campaign_id": "24624882387",
-        "impressions": 2671,
+        "impressions": 2670,
         "clicks": 0,
-        "cost_usd": 0.8129
+        "cost_usd": 0.8125
       },
       {
         "date": "2026-12-17",
         "age": "AGE_RANGE_65_UP",
         "campaign_id": "24624882387",
-        "impressions": 2108,
+        "impressions": 2107,
         "clicks": 1,
-        "cost_usd": 0.6632
+        "cost_usd": 0.6628
       },
       {
         "date": "2026-12-17",
@@ -51171,57 +51638,113 @@
         "date": "2026-12-18",
         "age": "AGE_RANGE_18_24",
         "campaign_id": "24624882387",
-        "impressions": 1530,
+        "impressions": 2652,
         "clicks": 0,
-        "cost_usd": 0.5034
+        "cost_usd": 0.8695
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_25_34",
         "campaign_id": "24624882387",
-        "impressions": 3236,
+        "impressions": 5928,
         "clicks": 0,
-        "cost_usd": 1.0703
+        "cost_usd": 1.9499
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_35_44",
         "campaign_id": "24624882387",
-        "impressions": 3175,
+        "impressions": 6040,
         "clicks": 2,
-        "cost_usd": 1.0446
+        "cost_usd": 1.9637
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_45_54",
         "campaign_id": "24624882387",
-        "impressions": 1670,
-        "clicks": 1,
-        "cost_usd": 0.547
+        "impressions": 3017,
+        "clicks": 2,
+        "cost_usd": 0.9868
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_55_64",
         "campaign_id": "24624882387",
-        "impressions": 1492,
+        "impressions": 2816,
         "clicks": 0,
-        "cost_usd": 0.4724
+        "cost_usd": 0.9182
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_65_UP",
         "campaign_id": "24624882387",
-        "impressions": 1123,
+        "impressions": 2108,
         "clicks": 2,
-        "cost_usd": 0.3638
+        "cost_usd": 0.7138
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_UNDETERMINED",
         "campaign_id": "24624882387",
-        "impressions": 1454,
+        "impressions": 2837,
         "clicks": 0,
-        "cost_usd": 0.4534
+        "cost_usd": 0.9136
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_18_24",
+        "campaign_id": "24624882387",
+        "impressions": 1385,
+        "clicks": 0,
+        "cost_usd": 0.4573
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_25_34",
+        "campaign_id": "24624882387",
+        "impressions": 3021,
+        "clicks": 0,
+        "cost_usd": 0.9903
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_35_44",
+        "campaign_id": "24624882387",
+        "impressions": 3192,
+        "clicks": 0,
+        "cost_usd": 1.0604
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_45_54",
+        "campaign_id": "24624882387",
+        "impressions": 1618,
+        "clicks": 0,
+        "cost_usd": 0.5332
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_55_64",
+        "campaign_id": "24624882387",
+        "impressions": 1561,
+        "clicks": 2,
+        "cost_usd": 0.5072
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_65_UP",
+        "campaign_id": "24624882387",
+        "impressions": 1278,
+        "clicks": 1,
+        "cost_usd": 0.4398
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_UNDETERMINED",
+        "campaign_id": "24624882387",
+        "impressions": 1675,
+        "clicks": 0,
+        "cost_usd": 0.5744
       },
       {
         "date": "2026-12-14",
@@ -51347,9 +51870,9 @@
         "date": "2026-12-16",
         "age": "AGE_RANGE_25_34",
         "campaign_id": "24625140912",
-        "impressions": 5763,
+        "impressions": 5762,
         "clicks": 1,
-        "cost_usd": 1.882
+        "cost_usd": 1.8819
       },
       {
         "date": "2026-12-16",
@@ -51403,9 +51926,9 @@
         "date": "2026-12-17",
         "age": "AGE_RANGE_25_34",
         "campaign_id": "24625140912",
-        "impressions": 5070,
+        "impressions": 5069,
         "clicks": 0,
-        "cost_usd": 1.8265
+        "cost_usd": 1.8261
       },
       {
         "date": "2026-12-17",
@@ -51451,57 +51974,169 @@
         "date": "2026-12-18",
         "age": "AGE_RANGE_18_24",
         "campaign_id": "24625140912",
-        "impressions": 1035,
+        "impressions": 1845,
         "clicks": 0,
-        "cost_usd": 0.374
+        "cost_usd": 0.6785
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_25_34",
         "campaign_id": "24625140912",
-        "impressions": 2965,
-        "clicks": 0,
-        "cost_usd": 1.0751
+        "impressions": 5129,
+        "clicks": 1,
+        "cost_usd": 1.8996
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_35_44",
         "campaign_id": "24625140912",
-        "impressions": 3092,
+        "impressions": 5362,
         "clicks": 0,
-        "cost_usd": 1.1271
+        "cost_usd": 2.0145
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_45_54",
         "campaign_id": "24625140912",
-        "impressions": 1960,
+        "impressions": 3365,
         "clicks": 0,
-        "cost_usd": 0.684
+        "cost_usd": 1.2187
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_55_64",
         "campaign_id": "24625140912",
-        "impressions": 2141,
+        "impressions": 3584,
         "clicks": 0,
-        "cost_usd": 0.736
+        "cost_usd": 1.2482
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_65_UP",
         "campaign_id": "24625140912",
-        "impressions": 1632,
-        "clicks": 0,
-        "cost_usd": 0.5685
+        "impressions": 2764,
+        "clicks": 1,
+        "cost_usd": 0.9782
       },
       {
         "date": "2026-12-18",
         "age": "AGE_RANGE_UNDETERMINED",
         "campaign_id": "24625140912",
-        "impressions": 455,
+        "impressions": 838,
         "clicks": 0,
-        "cost_usd": 0.1404
+        "cost_usd": 0.2637
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_18_24",
+        "campaign_id": "24625140912",
+        "impressions": 1012,
+        "clicks": 0,
+        "cost_usd": 0.349
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_25_34",
+        "campaign_id": "24625140912",
+        "impressions": 2699,
+        "clicks": 0,
+        "cost_usd": 0.9693
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_35_44",
+        "campaign_id": "24625140912",
+        "impressions": 3077,
+        "clicks": 0,
+        "cost_usd": 1.1374
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_45_54",
+        "campaign_id": "24625140912",
+        "impressions": 1807,
+        "clicks": 1,
+        "cost_usd": 0.6318
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_55_64",
+        "campaign_id": "24625140912",
+        "impressions": 1897,
+        "clicks": 0,
+        "cost_usd": 0.6216
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_65_UP",
+        "campaign_id": "24625140912",
+        "impressions": 1427,
+        "clicks": 0,
+        "cost_usd": 0.4697
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_UNDETERMINED",
+        "campaign_id": "24625140912",
+        "impressions": 494,
+        "clicks": 0,
+        "cost_usd": 0.1526
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_18_24",
+        "campaign_id": "24651361160",
+        "impressions": 4,
+        "clicks": 0,
+        "cost_usd": 0.0006
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_25_34",
+        "campaign_id": "24651361160",
+        "impressions": 120,
+        "clicks": 1,
+        "cost_usd": 0.0443
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_35_44",
+        "campaign_id": "24651361160",
+        "impressions": 96,
+        "clicks": 2,
+        "cost_usd": 0.057
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_45_54",
+        "campaign_id": "24651361160",
+        "impressions": 55,
+        "clicks": 0,
+        "cost_usd": 0.0263
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_55_64",
+        "campaign_id": "24651361160",
+        "impressions": 23,
+        "clicks": 0,
+        "cost_usd": 0.0133
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_65_UP",
+        "campaign_id": "24651361160",
+        "impressions": 14,
+        "clicks": 0,
+        "cost_usd": 0.0088
+      },
+      {
+        "date": "2026-12-19",
+        "age": "AGE_RANGE_UNDETERMINED",
+        "campaign_id": "24651361160",
+        "impressions": 4,
+        "clicks": 0,
+        "cost_usd": 0.0012
       }
     ]
   }
